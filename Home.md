@@ -1,0 +1,4 @@
+- Video para docentes de escuelas primarias y secundarias sobre:
+-- ¿Que es el pensamiento computacional?
+-- ¿Por qué esta actividad que realizamos? y en que se diferencia de otras //Aca es donde contamos que nuestras actividades son para ejercitar el pensamiento computacional y ejercitar conceptos sus materias escolares. Y por eso creemos que los docentes puedan empezar a volcarlo en el aula mas. 
+- Video para los chicos de primaria, de como usar el juego, como jugarlo !
